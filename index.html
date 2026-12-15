@@ -395,21 +395,54 @@ tailwind.config = {
       <p class="mt-5 text-[15px] leading-relaxed text-ink2" data-i18n="vid_lead">Interviews et pastilles vidéo publiées sur Instagram, où elle explique ses techniques et répond aux questions les plus fréquentes.</p>
     </div>
     <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <div class="bg-white border border-line rounded-lg overflow-hidden">
-        <iframe src="https://www.instagram.com/reel/DLkwwtMNGPv/embed/" title="Specta Experts, nymphoplastie au laser CO2" class="w-full block" style="height:520px;border:0" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-        <div class="px-4 py-3 border-t border-line text-[11px] tracking-wide text-ink2/70">Specta Experts · nymphoplastie au laser CO₂</div>
+      <div class="igcard bg-white border border-line overflow-hidden group" data-src="https://www.instagram.com/reel/DLkwwtMNGPv/embed/">
+        <button type="button" class="igplay relative block w-full text-start" aria-label="Lire la vidéo : Nymphoplastie au laser CO₂ Pentagone III PRO">
+          <img src="assets/ig_specta.jpg" alt="Nymphoplastie au laser CO₂ Pentagone III PRO" class="w-full h-[360px] object-cover" loading="lazy" />
+          <span class="absolute inset-0 bg-ink/25 group-hover:bg-ink/15 transition"></span>
+          <span class="absolute inset-0 flex items-center justify-center">
+            <span class="w-16 h-16 rounded-full bg-white/95 flex items-center justify-center shadow-lg group-hover:scale-105 transition">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#A8475C"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </span>
+        </button>
+        <div class="px-4 py-3 border-t border-line">
+          <div class="text-[11px] tracking-wide text-rose">Specta Experts · nymphoplastie au laser CO₂</div>
+          <div class="text-[13px] text-ink mt-1 leading-snug">Nymphoplastie au laser CO₂ Pentagone III PRO</div>
+        </div>
       </div>
-      <div class="bg-white border border-line rounded-lg overflow-hidden">
-        <iframe src="https://www.instagram.com/reel/DCzBDqpt9uU/embed/" title="Dr Ghita Essouiti, gynécologie esthétique" class="w-full block" style="height:520px;border:0" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-        <div class="px-4 py-3 border-t border-line text-[11px] tracking-wide text-ink2/70">Vasco Wellness · gynécologie esthétique</div>
+      <div class="igcard bg-white border border-line overflow-hidden group" data-src="https://www.instagram.com/reel/DCzBDqpt9uU/embed/">
+        <button type="button" class="igplay relative block w-full text-start" aria-label="Lire la vidéo : Gynécologie esthétique et confiance en soi">
+          <img src="assets/ig_vasco.jpg" alt="Gynécologie esthétique et confiance en soi" class="w-full h-[360px] object-cover" loading="lazy" />
+          <span class="absolute inset-0 bg-ink/25 group-hover:bg-ink/15 transition"></span>
+          <span class="absolute inset-0 flex items-center justify-center">
+            <span class="w-16 h-16 rounded-full bg-white/95 flex items-center justify-center shadow-lg group-hover:scale-105 transition">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#A8475C"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </span>
+        </button>
+        <div class="px-4 py-3 border-t border-line">
+          <div class="text-[11px] tracking-wide text-rose">Vasco Wellness · gynécologie esthétique</div>
+          <div class="text-[13px] text-ink mt-1 leading-snug">Gynécologie esthétique et confiance en soi</div>
+        </div>
       </div>
-      <div class="bg-white border border-line rounded-lg overflow-hidden">
-        <iframe src="https://www.instagram.com/reel/DWerTCHEZDI/embed/" title="NQIYA, éducation et bien-être intime" class="w-full block" style="height:520px;border:0" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
-        <div class="px-4 py-3 border-t border-line text-[11px] tracking-wide text-ink2/70">NQIYA · éducation intime</div>
+      <div class="igcard bg-white border border-line overflow-hidden group" data-src="https://www.instagram.com/reel/DWerTCHEZDI/embed/">
+        <button type="button" class="igplay relative block w-full text-start" aria-label="Lire la vidéo : Éducation et bien-être intime féminin">
+          <img src="assets/ig_nqiya.jpg" alt="Éducation et bien-être intime féminin" class="w-full h-[360px] object-cover" loading="lazy" />
+          <span class="absolute inset-0 bg-ink/25 group-hover:bg-ink/15 transition"></span>
+          <span class="absolute inset-0 flex items-center justify-center">
+            <span class="w-16 h-16 rounded-full bg-white/95 flex items-center justify-center shadow-lg group-hover:scale-105 transition">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#A8475C"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </span>
+        </button>
+        <div class="px-4 py-3 border-t border-line">
+          <div class="text-[11px] tracking-wide text-rose">NQIYA · éducation intime</div>
+          <div class="text-[13px] text-ink mt-1 leading-snug">Éducation et bien-être intime féminin</div>
+        </div>
       </div>
     </div>
     <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
-      <p class="text-[11px] text-ink2/60 max-w-2xl" data-i18n="vid_note">Vidéos publiées par des comptes partenaires et par NQIYA, son programme d'éducation intime. Les vidéos se lisent directement ici, sans quitter le site.</p>
+      <p class="text-[11px] text-ink2/60 max-w-2xl" data-i18n="vid_note">Vidéos publiées sur Instagram par des comptes partenaires et par NQIYA, son programme d'éducation intime. Un clic lance la lecture ici même.</p>
       <a href="https://www.instagram.com/dr.ghita.essouiti" target="_blank" rel="noopener" class="text-[12px] text-rose whitespace-nowrap" data-i18n="vid_more">Voir son compte Instagram →</a>
     </div>
   </div>
@@ -808,6 +841,17 @@ form.addEventListener('submit', e => {
   note.classList.remove('hidden');
 });
 document.getElementById('heroWa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Bonjour, je souhaite prendre rendez-vous.');
+
+/* click-to-play Instagram embeds */
+document.querySelectorAll('.igcard').forEach(card => {
+  const btn = card.querySelector('.igplay');
+  btn.addEventListener('click', () => {
+    const src = card.getAttribute('data-src');
+    const wrap = document.createElement('div');
+    wrap.innerHTML = '<iframe src="'+src+'" title="Instagram" class="w-full block" style="height:560px;border:0" scrolling="no" allowtransparency="true" allowfullscreen></iframe>';
+    btn.replaceWith(wrap.firstChild);
+  });
+});
 
 /* language from URL, then restore saved preference */
 try {
